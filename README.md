@@ -9,7 +9,7 @@
 4. Hungría Domínguez Samuel Darío
 
 ## 🎥 Video del proyecto
-**Enlace:** _(pegar aquí el link del video, máx. 10 min Hola)_
+**Enlace:** https://drive.google.com/file/d/1AV_pE_c1iIwjyH69TK-Tnv99Xo-Vcuz4/view?usp=sharing
 
 ---
 
