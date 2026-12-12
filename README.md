@@ -1,6 +1,10 @@
 # 🚚 LogiAndes S.A. — Asistente de Despacho con Agentes LangChain + Gemini
 
-**Equipo:** Los Caracales Flopperos · **Empresa asignada:** LogiAndes S.A. (Equipo 1) · Proyecto Final — Semillero de Inteligencia Artificial 2026
+**Equipo:** Los Caracales Flopperos.
+
+**Empresa asignada:** LogiAndes S.A. 
+
+Proyecto Final — Semillero de Inteligencia Artificial 2026.
 
 ## Integrantes
 1. Cagua Lucio Derek Geanpierre (Líder)
